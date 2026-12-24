@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <meta name="description" content="Scan a QR code to visit Frontend Mentor.">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+
+  <title>Frontend Mentor | QR code component</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap gives us some ready-made layout classes. -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- Our own CSS handles the colors and QR card details. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="min-vh-100 d-flex align-items-center justify-content-center p-3">
+  <!-- Bootstrap's card class gives this a basic card, then qr-card adds our size. -->
+  <main class="card qr-card border-0 p-3 pb-4 shadow-sm text-center">
+    <img
+      class="img-fluid rounded-3"
+      src="image-qr-code.png"
+      alt="QR code to visit Frontend Mentor"
+      width="288"
+      height="288"
+    >
+    <!-- This is the main message on the card. -->
+    <h1 class="qr-title">Improve your front-end skills by building projects</h1>
+    <!-- And this is the smaller bit underneath it. -->
+    <p class="qr-description">Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+  </main>
+</body>
+</html>
